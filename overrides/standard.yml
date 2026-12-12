@@ -1,6 +1,6 @@
 services:
   nginx-proxy-manager:
-    image: jc21/nginx-proxy-manager:${TAG:-2.17}
+    image: jc21/nginx-proxy-manager:${TAG:-2.17.1}
 
     environment:
       TZ: "${TZ:-Australia/Brisbane}"
